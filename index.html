@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <h2 class="logo">MyPortfolio</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#certifications">Certifications</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h1>Hello, I'm <span class="highlight">Your Name</span></h1>
+            <p>Frontend Developer • Designer • Problem Solver</p>
+            <button onclick="scrollToSection('projects')" class="btn">View My Work</button>
+        </div>
+        <div class="hero-circle"></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about section">
+        <h2 class="section-title">About Me</h2>
+        <p>
+            I am a passionate developer focused on building beautiful, user-friendly digital experiences.
+            I specialize in frontend development, UI design, interactive interfaces, and crafting responsive web applications.
+            I love solving problems, learning new technologies, and turning creative ideas into functional products.
+        </p>
+        <p>
+            When I am not coding, I explore UI trends, create design concepts, and experiment with animations to make my
+            websites feel more alive. My goal is to become a full‑stack developer and contribute to impactful projects.
+        </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="skills section">
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skill">
+            <p>HTML</p>
+            <div class="bar"><div class="progress" style="--value:90%"></div></div>
+        </div>
+
+        <div class="skill">
+            <p>CSS</p>
+            <div class="bar"><div class="progress" style="--value:85%"></div></div>
+        </div>
+
+        <div class="skill">
+            <p>JavaScript</p>
+            <div class="bar"><div class="progress" style="--value:75%"></div></div>
+        </div>
+
+        <div class="skill">
+            <p>React JS</p>
+            <div class="bar"><div class="progress" style="--value:70%"></div></div>
+        </div>
+
+        <div class="skill">
+            <p>UI/UX Design</p>
+            <div class="bar"><div class="progress" style="--value:80%"></div></div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="experience section">
+        <h2 class="section-title">Experience</h2>
+
+        <div class="exp-card">
+            <h3>Frontend Developer Intern – ABC Tech</h3>
+            <p>2024 – 2025</p>
+            <ul>
+                <li>Developed responsive websites using HTML, CSS, and JavaScript.</li>
+                <li>Collaborated with UI/UX team to improve user experience.</li>
+                <li>Optimized page performance and accessibility.</li>
+            </ul>
+        </div>
+
+        <div class="exp-card">
+            <h3>Freelance Web Designer</h3>
+            <p>2023 – Present</p>
+            <ul>
+                <li>Designed modern landing pages and portfolio websites.</li>
+                <li>Delivered custom branding and UI design work.</li>
+                <li>Created animations to enhance visual appeal.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications" class="certifications section">
+        <h2 class="section-title">Certifications</h2>
+        <ul>
+            <li>Frontend Development – Coursera</li>
+            <li>JavaScript Essentials – Udemy</li>
+            <li>Responsive Web Design – freeCodeCamp</li>
+        </ul>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects section">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="project-container">
+            <div class="card">
+                <h3>Weather App</h3>
+                <p>Modern UI weather application with live API data.</p>
+            </div>
+
+            <div class="card">
+                <h3>Task Manager</h3>
+                <p>A productivity tool to manage daily tasks efficiently.</p>
+            </div>
+
+            <div class="card">
+                <h3>Portfolio Website</h3>
+                <p>A personal branding site with modern animations.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact section">
+        <h2 class="section-title">Contact Me</h2>
+
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <textarea placeholder="Message" required></textarea>
+            <button type="submit" class="btn">Send</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 Your Name | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
